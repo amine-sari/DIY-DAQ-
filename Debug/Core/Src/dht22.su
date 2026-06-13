@@ -1,0 +1,4 @@
+../Core/Src/dht22.c:12:13:delay_us	16	static
+../Core/Src/dht22.c:17:13:Set_Pin	32	static
+../Core/Src/dht22.c:31:6:DHT22_Init	16	static
+../Core/Src/dht22.c:36:7:DHT22_GetHumidity	24	static

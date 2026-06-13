@@ -1,0 +1,2 @@
+../Core/Src/acs712.c:11:7:ACS712_GetCurrentv	32	static
+../Core/Src/acs712.c:36:7:ACS712_GetCurrent	40	static

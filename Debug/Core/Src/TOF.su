@@ -1,0 +1,4 @@
+../Core/Src/TOF.c:22:26:WriteReg	32	static
+../Core/Src/TOF.c:27:26:ReadReg	24	static
+../Core/Src/TOF.c:35:8:VL53L0X_Init	16	static
+../Core/Src/TOF.c:131:10:VL53L0X_GetDistanceMM	16	static

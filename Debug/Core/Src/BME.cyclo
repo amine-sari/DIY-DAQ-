@@ -1,0 +1,4 @@
+../Core/Src/BME.c:15:13:wr	1
+../Core/Src/BME.c:20:13:rd	1
+../Core/Src/BME.c:25:6:BME_Init	1
+../Core/Src/BME.c:42:5:BME_Read	3
